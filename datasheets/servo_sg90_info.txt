@@ -1,0 +1,14 @@
+You can find datasheets or pinout information for commonly used SG90 type servo motors at the link below.
+
+A generic SG90 Datasheet:
+https://components101.com/motors/sg90-servo-motor
+
+Important Information:
+- Operating Voltage: 4.8V - 6V
+- PWM Signal Frequency: 50Hz (20ms period)
+- Control Signal (Pulse Width): ~1ms (0 degrees) to ~2ms (180 degrees).
+
+Pinout:
+- Red Cable: VCC (5V)
+- Brown/Black Cable: GND (Ground)
+- Orange/Yellow Cable: Signal (PWM)
