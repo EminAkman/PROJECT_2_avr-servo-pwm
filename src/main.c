@@ -22,6 +22,7 @@ void init_pwm() {
     // We use TCCR1B for WGM13 and WGM12, and TCCR1A for WGM11 and WGM10.
     TCCR1A |= (1 << WGM11); // Fast PWM Mode 14 (WGM11)
     TCCR1B |= (1 << WGM13) | (1 << WGM12); // Fast PWM Mode 14 (WGM13, WGM12)
+    
 
     // 3. Set the prescaler to 64 (CS11 and CS10 bits)
     TCCR1B |= (1 << CS11) | (1 << CS10); // Prescaler = 64
